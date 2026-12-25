@@ -75,6 +75,17 @@ Two real `qwen-flash` episodes are committed in `examples/` (verified free of an
 
 These two episodes come from one task family with N=1 task per variant (illustrative trajectories, not a statistical benchmark).
 
+
+## Grader calibration matrix (`calibrate.py`)
+
+Run `python calibrate.py` (offline, no API key) to evaluate grader discrimination across `reference_solution`, `alternative_solver_lm`, `alternative_peak_order_swap` (Gauss), `starter_script_naive`, `tampered_sse_partial`, `unit_scale_distorted`, and `invalid_nonpositive` cases on Gauss1, Rat43 and Misra1a in both clean and unit-mm variants.
+
+Verified output (`examples/calibration_report.json`): **38 evaluations (17 pass, 21 fail)** with all core assertions passing:
+- Reference, LM-alternative and peak-permutation alternatives pass in every variant (reasonable alternatives accepted).
+- Naive starter script passes 3/3 clean variants and fails 3/3 mm unit-trap variants (unit mismatch correctly rejected).
+- Tampered-SSE partial completions fail `consistent` while `fit` stays true (partial completion separated from full success).
+- Invalid non-positive parameters fail `valid`.
+
 ## Data rights and license
 
 Code license: **Apache License 2.0** (see `LICENSE`). Source datasets belong to the U.S. National Institute of Standards and Technology (NIST) Statistical Reference Datasets (`https://www.itl.nist.gov/div898/strd/nls/`), referenced by URL and hash only. Check NIST citation and terms before redistributing any derived data bundles.

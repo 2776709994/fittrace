@@ -5,6 +5,7 @@ import math
 import sys
 from pathlib import Path
 from fittrace import read, report, grade, digest
+import numpy as np
 
 
 def grade_workspace(repo, ws_dir, submission):
@@ -21,9 +22,10 @@ def grade_workspace(repo, ws_dir, submission):
     if not same_rows or t['id'] != meta['model_name']:
         raise ValueError('workspace observations do not match canonical task')
     p = submission['p']
-    rep = report(t, p)
-    payload = dict(p=p, pred=rep['pred'], sse=rep['sse'])
-    checks, evidence = grade(t, k, payload)
+    with np.errstate(over='ignore', invalid='ignore', divide='ignore'):
+        rep = report(t, p)
+        payload = dict(p=p, pred=submission.get('pred', rep['pred']), sse=submission.get('sse', rep['sse']))
+        checks, evidence = grade(t, k, payload)
     checks['unit_metadata_ok'] = meta['x_physical_unit'] == 'm'
     passed = all(checks.values())
     return dict(task=meta['id'], model_name=meta['model_name'], checks=checks, evidence=evidence, passed=passed)

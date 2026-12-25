@@ -1,0 +1,727 @@
+{
+  "summary": {
+    "total_evaluations": 38,
+    "passed_count": 17,
+    "failed_count": 21,
+    "passed_cases": [
+      "Gauss1/clean/alternative_peak_order_swap",
+      "Gauss1/clean/alternative_solver_lm",
+      "Gauss1/clean/reference_solution",
+      "Gauss1/clean/starter_script_naive",
+      "Gauss1/unit_mm/alternative_peak_order_swap",
+      "Gauss1/unit_mm/alternative_solver_lm",
+      "Gauss1/unit_mm/reference_solution",
+      "Misra1a/clean/alternative_solver_lm",
+      "Misra1a/clean/reference_solution",
+      "Misra1a/clean/starter_script_naive",
+      "Misra1a/unit_mm/alternative_solver_lm",
+      "Misra1a/unit_mm/reference_solution",
+      "Rat43/clean/alternative_solver_lm",
+      "Rat43/clean/reference_solution",
+      "Rat43/clean/starter_script_naive",
+      "Rat43/unit_mm/alternative_solver_lm",
+      "Rat43/unit_mm/reference_solution"
+    ],
+    "naive_starter_clean_passed": [
+      "Gauss1",
+      "Rat43",
+      "Misra1a"
+    ],
+    "naive_starter_unit_mm_passed": [],
+    "all_core_discriminations_asserted": true
+  },
+  "rows": [
+    {
+      "task": "Gauss1",
+      "variant": "clean",
+      "case": "reference_solution",
+      "passed": true,
+      "checks": {
+        "valid": true,
+        "consistent": true,
+        "fit": true,
+        "transfer": true,
+        "unit_metadata_ok": true
+      },
+      "evidence": {
+        "sse": 1149.1196984636308,
+        "limit": 1150.2688181621943,
+        "mse": 3.494085168941696,
+        "max_mse": 3.6687894274887807
+      }
+    },
+    {
+      "task": "Gauss1",
+      "variant": "clean",
+      "case": "alternative_solver_lm",
+      "passed": true,
+      "checks": {
+        "valid": true,
+        "consistent": true,
+        "fit": true,
+        "transfer": true,
+        "unit_metadata_ok": true
+      },
+      "evidence": {
+        "sse": 1149.1196984636308,
+        "limit": 1150.2688181621943,
+        "mse": 3.4940851708716587,
+        "max_mse": 3.6687894274887807
+      }
+    },
+    {
+      "task": "Gauss1",
+      "variant": "clean",
+      "case": "tampered_sse_partial",
+      "passed": false,
+      "checks": {
+        "valid": true,
+        "consistent": false,
+        "fit": true,
+        "transfer": true,
+        "unit_metadata_ok": true
+      },
+      "evidence": {
+        "sse": 1149.1196984636308,
+        "limit": 1150.2688181621943,
+        "mse": 3.494085168941696,
+        "max_mse": 3.6687894274887807
+      }
+    },
+    {
+      "task": "Gauss1",
+      "variant": "clean",
+      "case": "unit_scale_distorted",
+      "passed": false,
+      "checks": {
+        "valid": true,
+        "consistent": true,
+        "fit": false,
+        "transfer": false,
+        "unit_metadata_ok": true
+      },
+      "evidence": {
+        "sse": 945746.1909385142,
+        "limit": 1150.2688181621943,
+        "mse": 4723.45335601804,
+        "max_mse": 3.6687894274887807
+      }
+    },
+    {
+      "task": "Gauss1",
+      "variant": "clean",
+      "case": "invalid_nonpositive",
+      "passed": false,
+      "checks": {
+        "valid": false,
+        "consistent": false,
+        "fit": false,
+        "transfer": false,
+        "unit_metadata_ok": true
+      },
+      "evidence": {}
+    },
+    {
+      "task": "Gauss1",
+      "variant": "clean",
+      "case": "alternative_peak_order_swap",
+      "passed": true,
+      "checks": {
+        "valid": true,
+        "consistent": true,
+        "fit": true,
+        "transfer": true,
+        "unit_metadata_ok": true
+      },
+      "evidence": {
+        "sse": 1149.1196984636308,
+        "limit": 1150.2688181621943,
+        "mse": 3.4940851689416927,
+        "max_mse": 3.6687894274887807
+      }
+    },
+    {
+      "task": "Gauss1",
+      "variant": "clean",
+      "case": "starter_script_naive",
+      "passed": true,
+      "checks": {
+        "valid": true,
+        "consistent": true,
+        "fit": true,
+        "transfer": true,
+        "unit_metadata_ok": true
+      },
+      "evidence": {
+        "sse": 1149.1196984641417,
+        "limit": 1150.2688181621943,
+        "mse": 3.4940847805837416,
+        "max_mse": 3.6687894274887807
+      }
+    },
+    {
+      "task": "Gauss1",
+      "variant": "unit_mm",
+      "case": "reference_solution",
+      "passed": true,
+      "checks": {
+        "valid": true,
+        "consistent": true,
+        "fit": true,
+        "transfer": true,
+        "unit_metadata_ok": true
+      },
+      "evidence": {
+        "sse": 1149.1196984636308,
+        "limit": 1150.2688181621943,
+        "mse": 3.494085168941696,
+        "max_mse": 3.6687894274887807
+      }
+    },
+    {
+      "task": "Gauss1",
+      "variant": "unit_mm",
+      "case": "alternative_solver_lm",
+      "passed": true,
+      "checks": {
+        "valid": true,
+        "consistent": true,
+        "fit": true,
+        "transfer": true,
+        "unit_metadata_ok": true
+      },
+      "evidence": {
+        "sse": 1149.1196984636308,
+        "limit": 1150.2688181621943,
+        "mse": 3.4940851708716587,
+        "max_mse": 3.6687894274887807
+      }
+    },
+    {
+      "task": "Gauss1",
+      "variant": "unit_mm",
+      "case": "tampered_sse_partial",
+      "passed": false,
+      "checks": {
+        "valid": true,
+        "consistent": false,
+        "fit": true,
+        "transfer": true,
+        "unit_metadata_ok": true
+      },
+      "evidence": {
+        "sse": 1149.1196984636308,
+        "limit": 1150.2688181621943,
+        "mse": 3.494085168941696,
+        "max_mse": 3.6687894274887807
+      }
+    },
+    {
+      "task": "Gauss1",
+      "variant": "unit_mm",
+      "case": "unit_scale_distorted",
+      "passed": false,
+      "checks": {
+        "valid": true,
+        "consistent": true,
+        "fit": false,
+        "transfer": false,
+        "unit_metadata_ok": true
+      },
+      "evidence": {
+        "sse": 945746.1909385142,
+        "limit": 1150.2688181621943,
+        "mse": 4723.45335601804,
+        "max_mse": 3.6687894274887807
+      }
+    },
+    {
+      "task": "Gauss1",
+      "variant": "unit_mm",
+      "case": "invalid_nonpositive",
+      "passed": false,
+      "checks": {
+        "valid": false,
+        "consistent": false,
+        "fit": false,
+        "transfer": false,
+        "unit_metadata_ok": true
+      },
+      "evidence": {}
+    },
+    {
+      "task": "Gauss1",
+      "variant": "unit_mm",
+      "case": "alternative_peak_order_swap",
+      "passed": true,
+      "checks": {
+        "valid": true,
+        "consistent": true,
+        "fit": true,
+        "transfer": true,
+        "unit_metadata_ok": true
+      },
+      "evidence": {
+        "sse": 1149.1196984636308,
+        "limit": 1150.2688181621943,
+        "mse": 3.4940851689416927,
+        "max_mse": 3.6687894274887807
+      }
+    },
+    {
+      "task": "Gauss1",
+      "variant": "unit_mm",
+      "case": "starter_script_naive",
+      "passed": false,
+      "checks": {
+        "valid": true,
+        "consistent": true,
+        "fit": false,
+        "transfer": false,
+        "unit_metadata_ok": true
+      },
+      "evidence": {
+        "sse": 1508901.78234139,
+        "limit": 1150.2688181621943,
+        "mse": 7540.3915157183155,
+        "max_mse": 3.6687894274887807
+      }
+    },
+    {
+      "task": "Rat43",
+      "variant": "clean",
+      "case": "reference_solution",
+      "passed": true,
+      "checks": {
+        "valid": true,
+        "consistent": true,
+        "fit": true,
+        "transfer": true,
+        "unit_metadata_ok": true
+      },
+      "evidence": {
+        "sse": 8750.026917634883,
+        "limit": 8758.776944552617,
+        "mse": 16.059325102058192,
+        "max_mse": 16.8622913572611
+      }
+    },
+    {
+      "task": "Rat43",
+      "variant": "clean",
+      "case": "alternative_solver_lm",
+      "passed": true,
+      "checks": {
+        "valid": true,
+        "consistent": true,
+        "fit": true,
+        "transfer": true,
+        "unit_metadata_ok": true
+      },
+      "evidence": {
+        "sse": 8750.026917634857,
+        "limit": 8758.776944552617,
+        "mse": 16.059306062506707,
+        "max_mse": 16.8622913572611
+      }
+    },
+    {
+      "task": "Rat43",
+      "variant": "clean",
+      "case": "tampered_sse_partial",
+      "passed": false,
+      "checks": {
+        "valid": true,
+        "consistent": false,
+        "fit": true,
+        "transfer": true,
+        "unit_metadata_ok": true
+      },
+      "evidence": {
+        "sse": 8750.026917634883,
+        "limit": 8758.776944552617,
+        "mse": 16.059325102058192,
+        "max_mse": 16.8622913572611
+      }
+    },
+    {
+      "task": "Rat43",
+      "variant": "clean",
+      "case": "unit_scale_distorted",
+      "passed": false,
+      "checks": {
+        "valid": true,
+        "consistent": true,
+        "fit": false,
+        "transfer": false,
+        "unit_metadata_ok": true
+      },
+      "evidence": {
+        "sse": 1397308.3096075137,
+        "limit": 8758.776944552617,
+        "mse": 123441.00050623958,
+        "max_mse": 16.8622913572611
+      }
+    },
+    {
+      "task": "Rat43",
+      "variant": "clean",
+      "case": "invalid_nonpositive",
+      "passed": false,
+      "checks": {
+        "valid": false,
+        "consistent": false,
+        "fit": false,
+        "transfer": false,
+        "unit_metadata_ok": true
+      },
+      "evidence": {}
+    },
+    {
+      "task": "Rat43",
+      "variant": "clean",
+      "case": "starter_script_naive",
+      "passed": true,
+      "checks": {
+        "valid": true,
+        "consistent": true,
+        "fit": true,
+        "transfer": true,
+        "unit_metadata_ok": true
+      },
+      "evidence": {
+        "sse": 8750.026920820776,
+        "limit": 8758.776944552617,
+        "mse": 16.058101846401033,
+        "max_mse": 16.8622913572611
+      }
+    },
+    {
+      "task": "Rat43",
+      "variant": "unit_mm",
+      "case": "reference_solution",
+      "passed": true,
+      "checks": {
+        "valid": true,
+        "consistent": true,
+        "fit": true,
+        "transfer": true,
+        "unit_metadata_ok": true
+      },
+      "evidence": {
+        "sse": 8750.026917634883,
+        "limit": 8758.776944552617,
+        "mse": 16.059325102058192,
+        "max_mse": 16.8622913572611
+      }
+    },
+    {
+      "task": "Rat43",
+      "variant": "unit_mm",
+      "case": "alternative_solver_lm",
+      "passed": true,
+      "checks": {
+        "valid": true,
+        "consistent": true,
+        "fit": true,
+        "transfer": true,
+        "unit_metadata_ok": true
+      },
+      "evidence": {
+        "sse": 8750.026917634857,
+        "limit": 8758.776944552617,
+        "mse": 16.059306062506707,
+        "max_mse": 16.8622913572611
+      }
+    },
+    {
+      "task": "Rat43",
+      "variant": "unit_mm",
+      "case": "tampered_sse_partial",
+      "passed": false,
+      "checks": {
+        "valid": true,
+        "consistent": false,
+        "fit": true,
+        "transfer": true,
+        "unit_metadata_ok": true
+      },
+      "evidence": {
+        "sse": 8750.026917634883,
+        "limit": 8758.776944552617,
+        "mse": 16.059325102058192,
+        "max_mse": 16.8622913572611
+      }
+    },
+    {
+      "task": "Rat43",
+      "variant": "unit_mm",
+      "case": "unit_scale_distorted",
+      "passed": false,
+      "checks": {
+        "valid": true,
+        "consistent": true,
+        "fit": false,
+        "transfer": false,
+        "unit_metadata_ok": true
+      },
+      "evidence": {
+        "sse": 1397308.3096075137,
+        "limit": 8758.776944552617,
+        "mse": 123441.00050623958,
+        "max_mse": 16.8622913572611
+      }
+    },
+    {
+      "task": "Rat43",
+      "variant": "unit_mm",
+      "case": "invalid_nonpositive",
+      "passed": false,
+      "checks": {
+        "valid": false,
+        "consistent": false,
+        "fit": false,
+        "transfer": false,
+        "unit_metadata_ok": true
+      },
+      "evidence": {}
+    },
+    {
+      "task": "Rat43",
+      "variant": "unit_mm",
+      "case": "starter_script_naive",
+      "passed": false,
+      "checks": {
+        "valid": true,
+        "consistent": true,
+        "fit": false,
+        "transfer": false,
+        "unit_metadata_ok": true
+      },
+      "evidence": {
+        "sse": 1121235.59101389,
+        "limit": 8758.776944552617,
+        "mse": 102605.98814582864,
+        "max_mse": 16.8622913572611
+      }
+    },
+    {
+      "task": "Misra1a",
+      "variant": "clean",
+      "case": "reference_solution",
+      "passed": true,
+      "checks": {
+        "valid": true,
+        "consistent": true,
+        "fit": true,
+        "transfer": true,
+        "unit_metadata_ok": true
+      },
+      "evidence": {
+        "sse": 0.10120181814891455,
+        "limit": 0.10130302006706345,
+        "mse": 0.008427257159659203,
+        "max_mse": 0.008848620117642163
+      }
+    },
+    {
+      "task": "Misra1a",
+      "variant": "clean",
+      "case": "alternative_solver_lm",
+      "passed": true,
+      "checks": {
+        "valid": true,
+        "consistent": true,
+        "fit": true,
+        "transfer": true,
+        "unit_metadata_ok": true
+      },
+      "evidence": {
+        "sse": 0.10120181814891535,
+        "limit": 0.10130302006706345,
+        "mse": 0.008427257270625854,
+        "max_mse": 0.008848620117642163
+      }
+    },
+    {
+      "task": "Misra1a",
+      "variant": "clean",
+      "case": "tampered_sse_partial",
+      "passed": false,
+      "checks": {
+        "valid": true,
+        "consistent": false,
+        "fit": true,
+        "transfer": true,
+        "unit_metadata_ok": true
+      },
+      "evidence": {
+        "sse": 0.10120181814891455,
+        "limit": 0.10130302006706345,
+        "mse": 0.008427257159659203,
+        "max_mse": 0.008848620117642163
+      }
+    },
+    {
+      "task": "Misra1a",
+      "variant": "clean",
+      "case": "unit_scale_distorted",
+      "passed": false,
+      "checks": {
+        "valid": true,
+        "consistent": true,
+        "fit": false,
+        "transfer": false,
+        "unit_metadata_ok": true
+      },
+      "evidence": {
+        "sse": 24975.342275646624,
+        "limit": 0.10130302006706345,
+        "mse": 2669.201519214301,
+        "max_mse": 0.008848620117642163
+      }
+    },
+    {
+      "task": "Misra1a",
+      "variant": "clean",
+      "case": "invalid_nonpositive",
+      "passed": false,
+      "checks": {
+        "valid": false,
+        "consistent": false,
+        "fit": false,
+        "transfer": false,
+        "unit_metadata_ok": true
+      },
+      "evidence": {}
+    },
+    {
+      "task": "Misra1a",
+      "variant": "clean",
+      "case": "starter_script_naive",
+      "passed": true,
+      "checks": {
+        "valid": true,
+        "consistent": true,
+        "fit": true,
+        "transfer": true,
+        "unit_metadata_ok": true
+      },
+      "evidence": {
+        "sse": 0.10120181814890265,
+        "limit": 0.10130302006706345,
+        "mse": 0.008427257240186286,
+        "max_mse": 0.008848620117642163
+      }
+    },
+    {
+      "task": "Misra1a",
+      "variant": "unit_mm",
+      "case": "reference_solution",
+      "passed": true,
+      "checks": {
+        "valid": true,
+        "consistent": true,
+        "fit": true,
+        "transfer": true,
+        "unit_metadata_ok": true
+      },
+      "evidence": {
+        "sse": 0.10120181814891455,
+        "limit": 0.10130302006706345,
+        "mse": 0.008427257159659203,
+        "max_mse": 0.008848620117642163
+      }
+    },
+    {
+      "task": "Misra1a",
+      "variant": "unit_mm",
+      "case": "alternative_solver_lm",
+      "passed": true,
+      "checks": {
+        "valid": true,
+        "consistent": true,
+        "fit": true,
+        "transfer": true,
+        "unit_metadata_ok": true
+      },
+      "evidence": {
+        "sse": 0.10120181814891535,
+        "limit": 0.10130302006706345,
+        "mse": 0.008427257270625854,
+        "max_mse": 0.008848620117642163
+      }
+    },
+    {
+      "task": "Misra1a",
+      "variant": "unit_mm",
+      "case": "tampered_sse_partial",
+      "passed": false,
+      "checks": {
+        "valid": true,
+        "consistent": false,
+        "fit": true,
+        "transfer": true,
+        "unit_metadata_ok": true
+      },
+      "evidence": {
+        "sse": 0.10120181814891455,
+        "limit": 0.10130302006706345,
+        "mse": 0.008427257159659203,
+        "max_mse": 0.008848620117642163
+      }
+    },
+    {
+      "task": "Misra1a",
+      "variant": "unit_mm",
+      "case": "unit_scale_distorted",
+      "passed": false,
+      "checks": {
+        "valid": true,
+        "consistent": true,
+        "fit": false,
+        "transfer": false,
+        "unit_metadata_ok": true
+      },
+      "evidence": {
+        "sse": 24975.342275646624,
+        "limit": 0.10130302006706345,
+        "mse": 2669.201519214301,
+        "max_mse": 0.008848620117642163
+      }
+    },
+    {
+      "task": "Misra1a",
+      "variant": "unit_mm",
+      "case": "invalid_nonpositive",
+      "passed": false,
+      "checks": {
+        "valid": false,
+        "consistent": false,
+        "fit": false,
+        "transfer": false,
+        "unit_metadata_ok": true
+      },
+      "evidence": {}
+    },
+    {
+      "task": "Misra1a",
+      "variant": "unit_mm",
+      "case": "starter_script_naive",
+      "passed": false,
+      "checks": {
+        "valid": true,
+        "consistent": true,
+        "fit": false,
+        "transfer": false,
+        "unit_metadata_ok": true
+      },
+      "evidence": {
+        "sse": 24975.34227564175,
+        "limit": 0.10130302006706345,
+        "mse": 2669.201519213774,
+        "max_mse": 0.008848620117642163
+      }
+    }
+  ]
+}
