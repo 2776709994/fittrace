@@ -1,0 +1,6 @@
+raw/
+private/
+tasks/
+runs/
+__pycache__/
+*.pyc
